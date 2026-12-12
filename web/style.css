@@ -1,0 +1,178 @@
+/* Mycelium Network demo — earthy greens and browns on warm paper. */
+:root {
+  --paper: #f6f0df;
+  --paper-deep: #efe5cb;
+  --ink: #2e2a1e;
+  --ink-soft: #5a5340;
+  --moss: #4a6b35;
+  --moss-deep: #33491f;
+  --bark: #6b4f2e;
+  --rust: #b4551f;
+  --line: #d8cbab;
+  --focus: #8a5a12;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+  line-height: 1.55;
+}
+
+.masthead, main, footer {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.masthead { padding-top: 40px; }
+.kicker {
+  margin: 0 0 6px;
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--moss-deep);
+}
+h1 { margin: 0 0 10px; font-size: 2.4rem; line-height: 1.1; font-weight: 600; }
+.lede { max-width: 68ch; color: var(--ink-soft); margin: 0 0 24px; }
+h2 { font-size: 1.15rem; margin: 28px 0 10px; }
+
+.canvas-wrap {
+  position: relative;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--paper-deep);
+  overflow: hidden;
+}
+canvas { display: block; width: 100%; height: auto; }
+canvas:focus-visible, button:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+.loading {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  background: var(--paper-deep);
+  color: var(--ink-soft);
+  font-style: italic;
+}
+.loading[hidden] { display: none; }
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  font-size: 0.92rem;
+  color: var(--ink-soft);
+}
+.legend li { display: flex; align-items: center; gap: 8px; }
+.swatch { display: inline-block; flex: none; }
+.swatch-node {
+  width: 10px; height: 10px; border-radius: 50%;
+  background: var(--bark);
+}
+.swatch-resource {
+  width: 12px; height: 12px;
+  background: var(--rust);
+  transform: rotate(45deg);
+  box-shadow: 0 0 0 2px var(--paper), 0 0 0 3.5px var(--rust);
+}
+.swatch-dead { font-weight: 700; color: #8a8172; line-height: 1; }
+.swatch-hypha { width: 26px; height: 5px; border-radius: 3px; background: var(--moss); }
+.swatch-path { width: 26px; height: 3px; border-radius: 2px; background: var(--rust); }
+
+.button-row { display: flex; flex-wrap: wrap; gap: 10px; }
+button {
+  font: inherit;
+  font-size: 0.98rem;
+  padding: 9px 16px;
+  border: 1px solid var(--moss-deep);
+  border-radius: 6px;
+  background: var(--moss);
+  color: #fdfaf0;
+  cursor: pointer;
+}
+button:hover { background: var(--moss-deep); }
+button:active { transform: translateY(1px); }
+#btn-kill, #btn-shift, #btn-reset {
+  background: var(--paper);
+  color: var(--moss-deep);
+}
+#btn-kill:hover, #btn-shift:hover, #btn-reset:hover { background: var(--paper-deep); }
+.hint { color: var(--ink-soft); font-size: 0.92rem; }
+kbd {
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-size: 0.85em;
+  border: 1px solid var(--line);
+  border-bottom-width: 2px;
+  border-radius: 4px;
+  padding: 0 5px;
+  background: #fdfaf0;
+}
+
+.counter-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+  margin: 0;
+}
+.counter-grid > div {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 12px 14px;
+  background: #fbf6e7;
+}
+.counter-grid dt {
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+.counter-grid dd {
+  margin: 4px 0 0;
+  font-size: 1.5rem;
+  font-variant-numeric: tabular-nums;
+}
+.status {
+  border-left: 4px solid var(--moss);
+  padding: 8px 14px;
+  margin: 18px 0 0;
+  background: #fbf6e7;
+}
+.note { color: var(--ink-soft); max-width: 72ch; }
+.rules ol { max-width: 72ch; padding-left: 1.4em; }
+.rules li { margin-bottom: 6px; }
+
+footer {
+  margin-top: 36px;
+  padding-top: 16px;
+  padding-bottom: 36px;
+  border-top: 1px solid var(--line);
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px; height: 1px;
+  margin: -1px; padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  button:active { transform: none; }
+}
