@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mycelium Network — in-browser simulation</title>
+<meta name="description" content="In-browser simulation of fungal routing: hyphae grow toward resources, thicken on successful paths, and prune when unused.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <p class="kicker">Fungal routing · simulation</p>
+  <h1>Mycelium Network</h1>
+  <p class="lede">
+    An <strong>in-browser simulation</strong> of hyphae routing: each tick,
+    nodes ask for a path to a resource. Paths that succeed thicken, every
+    hypha decays a little, thin hyphae are pruned, and new hyphae grow
+    toward resources. This page mirrors the core rules in JavaScript — it is
+    a simulation of the idea, not byte-identical to the Python core, and it
+    makes no claim about real fungi.
+  </p>
+</header>
+
+<main>
+  <section class="stage" aria-labelledby="stage-heading">
+    <h2 id="stage-heading" class="visually-hidden">Simulation canvas</h2>
+    <div class="canvas-wrap">
+      <canvas id="sim-canvas" width="920" height="620" tabindex="0" role="img"
+        aria-label="Canvas simulation: about sixty nodes joined by hyphae. Resource nodes are marked with a diamond. Dead nodes are marked with a cross. Use the controls below to pause, step, kill nodes, shift resources, or reset."></canvas>
+      <p id="loading" class="loading" role="status">Growing the first hyphae… loading simulation.</p>
+    </div>
+
+    <ul class="legend" aria-label="Legend">
+      <li><span class="swatch swatch-node" aria-hidden="true"></span> Node (dot)</li>
+      <li><span class="swatch swatch-resource" aria-hidden="true"></span> Resource node (diamond, ringed)</li>
+      <li><span class="swatch swatch-dead" aria-hidden="true">×</span> Dead node (cross)</li>
+      <li><span class="swatch swatch-hypha" aria-hidden="true"></span> Hypha — line width is its thickness</li>
+      <li><span class="swatch swatch-path" aria-hidden="true"></span> Path used on the last tick</li>
+      <li>Faint line: a possible hypha that could grow; dashed line: pruned, fading out</li>
+    </ul>
+  </section>
+
+  <section class="controls" aria-labelledby="controls-heading">
+    <h2 id="controls-heading">Controls</h2>
+    <div class="button-row">
+      <button type="button" id="btn-toggle" aria-pressed="false">Pause</button>
+      <button type="button" id="btn-step">Step one tick</button>
+      <button type="button" id="btn-kill">Kill 15% of nodes</button>
+      <button type="button" id="btn-shift">Shift resources</button>
+      <button type="button" id="btn-reset">Reset</button>
+    </div>
+    <p class="hint">
+      All controls are buttons: Tab to reach them, Enter or Space to press.
+      With the canvas focused, <kbd>P</kbd> pauses or plays and
+      <kbd>S</kbd> steps one tick.
+    </p>
+  </section>
+
+  <section class="counters" aria-labelledby="counters-heading">
+    <h2 id="counters-heading">What is happening</h2>
+    <dl class="counter-grid">
+      <div><dt>Tick</dt><dd id="stat-tick">0</dd></div>
+      <div><dt>Routing success, last tick</dt><dd id="stat-success">—</dd></div>
+      <div><dt>Routing success, overall</dt><dd id="stat-success-overall">—</dd></div>
+      <div><dt>Active hyphae</dt><dd id="stat-hyphae">—</dd></div>
+      <div><dt>Maintenance cost</dt><dd id="stat-maintenance">—</dd></div>
+      <div><dt>Nodes alive</dt><dd id="stat-alive">—</dd></div>
+    </dl>
+    <p id="stat-status" class="status" role="status" aria-live="polite">
+      Simulation loading.
+    </p>
+    <p class="note">
+      Maintenance cost is the sum over active hyphae of length × thickness:
+      thick, long hyphae are expensive to keep, which is why unused ones
+      decay and get pruned. Success is the share of that tick's queries that
+      found a path to a resource over active hyphae. Pruning can disconnect
+      parts of the network — when that happens the success counter shows it
+      rather than hiding it.
+    </p>
+  </section>
+
+  <section class="rules" aria-labelledby="rules-heading">
+    <h2 id="rules-heading">The rules being simulated</h2>
+    <ol>
+      <li><strong>Query.</strong> Each tick, a dozen living nodes ask for a route to the nearest resource, preferring thick hyphae (thickness-biased Dijkstra).</li>
+      <li><strong>Thicken.</strong> Hyphae on a successful path gain thickness.</li>
+      <li><strong>Decay and prune.</strong> Every hypha thins a little each tick; below a threshold it is pruned and fades out.</li>
+      <li><strong>Grow.</strong> New candidate hyphae activate, biased toward ones that shorten the way to a resource.</li>
+      <li><strong>Disturb.</strong> Kill 15% of nodes, or move the resources far away, and watch whether the network reroutes or stays broken.</li>
+    </ol>
+    <p class="note">
+      Deterministic seed: resetting replays the same forest floor. This is a
+      simulation for exploring the routing idea; the benchmarked numbers
+      live with the Python core, not on this page.
+    </p>
+  </section>
+</main>
+
+<footer>
+  <p>Mycelium Network — simulation only. No external resources are loaded by this page.</p>
+</footer>
+
+<script src="mycelium.js"></script>
+</body>
+</html>
