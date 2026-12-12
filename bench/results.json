@@ -1,0 +1,660 @@
+{
+  "n_nodes": 60,
+  "note": "In-process simulation only; numbers describe this model on the stated seeds, not any real network or fungus.",
+  "scenarios": {
+    "failures": {
+      "averaged": {
+        "mycelium": {
+          "maintenance_cost": 561.2011125419282,
+          "mean_length": 37.34851193741755,
+          "mean_stretch": 1.3106755571901485,
+          "recovery_ticks": 0.0,
+          "success_post": 0.9984999999999999,
+          "success_pre": 1.0,
+          "success_rate": 0.99925
+        },
+        "oracle": {
+          "maintenance_cost": 4944.000664827136,
+          "mean_length": 28.14342827441945,
+          "mean_stretch": 1.0,
+          "recovery_ticks": 0.0,
+          "success_post": 1.0,
+          "success_pre": 1.0,
+          "success_rate": 1.0
+        },
+        "static": {
+          "maintenance_cost": 4944.000664827136,
+          "mean_length": 27.171387250436982,
+          "mean_stretch": 1.0,
+          "recovery_ticks": 2.0,
+          "success_post": 0.9041666666666666,
+          "success_pre": 1.0,
+          "success_rate": 0.9520833333333334
+        }
+      },
+      "runs": [
+        {
+          "event_tick": 100,
+          "routers": {
+            "mycelium": {
+              "maintenance_cost": 546.5094122299898,
+              "mean_length": 37.740616701953265,
+              "mean_stretch": 1.3607529307964348,
+              "recovery_ticks": 0,
+              "success_post": 1.0,
+              "success_pre": 1.0,
+              "success_rate": 1.0
+            },
+            "oracle": {
+              "maintenance_cost": 5163.343759247035,
+              "mean_length": 27.088191364824315,
+              "mean_stretch": 1.0,
+              "recovery_ticks": 0,
+              "success_post": 1.0,
+              "success_pre": 1.0,
+              "success_rate": 1.0
+            },
+            "static": {
+              "maintenance_cost": 5163.343759247035,
+              "mean_length": 26.4512469242559,
+              "mean_stretch": 1.0,
+              "recovery_ticks": 0,
+              "success_post": 0.9041666666666667,
+              "success_pre": 1.0,
+              "success_rate": 0.9520833333333333
+            }
+          },
+          "scenario": "failures",
+          "seed": 42,
+          "ticks": 200
+        },
+        {
+          "event_tick": 100,
+          "routers": {
+            "mycelium": {
+              "maintenance_cost": 555.0560986124183,
+              "mean_length": 39.85610393218197,
+              "mean_stretch": 1.3068241342053262,
+              "recovery_ticks": 0,
+              "success_post": 0.9991666666666666,
+              "success_pre": 1.0,
+              "success_rate": 0.9995833333333334
+            },
+            "oracle": {
+              "maintenance_cost": 4423.113921722065,
+              "mean_length": 30.31420674949951,
+              "mean_stretch": 1.0,
+              "recovery_ticks": 0,
+              "success_post": 1.0,
+              "success_pre": 1.0,
+              "success_rate": 1.0
+            },
+            "static": {
+              "maintenance_cost": 4423.113921722065,
+              "mean_length": 29.91338444702275,
+              "mean_stretch": 1.0,
+              "recovery_ticks": 0,
+              "success_post": 0.9525,
+              "success_pre": 1.0,
+              "success_rate": 0.97625
+            }
+          },
+          "scenario": "failures",
+          "seed": 43,
+          "ticks": 200
+        },
+        {
+          "event_tick": 100,
+          "routers": {
+            "mycelium": {
+              "maintenance_cost": 570.0230876904653,
+              "mean_length": 37.810798634225016,
+              "mean_stretch": 1.3590768475556894,
+              "recovery_ticks": 0,
+              "success_post": 0.9958333333333333,
+              "success_pre": 1.0,
+              "success_rate": 0.9979166666666667
+            },
+            "oracle": {
+              "maintenance_cost": 4825.504308720894,
+              "mean_length": 27.645503362262502,
+              "mean_stretch": 1.0,
+              "recovery_ticks": 0,
+              "success_post": 1.0,
+              "success_pre": 1.0,
+              "success_rate": 1.0
+            },
+            "static": {
+              "maintenance_cost": 4825.504308720894,
+              "mean_length": 26.58348444481171,
+              "mean_stretch": 1.0,
+              "recovery_ticks": 10,
+              "success_post": 0.8491666666666666,
+              "success_pre": 1.0,
+              "success_rate": 0.9245833333333333
+            }
+          },
+          "scenario": "failures",
+          "seed": 44,
+          "ticks": 200
+        },
+        {
+          "event_tick": 100,
+          "routers": {
+            "mycelium": {
+              "maintenance_cost": 570.0773346445286,
+              "mean_length": 33.443950271309966,
+              "mean_stretch": 1.2711283370761117,
+              "recovery_ticks": 0,
+              "success_post": 1.0,
+              "success_pre": 1.0,
+              "success_rate": 1.0
+            },
+            "oracle": {
+              "maintenance_cost": 5487.834056472467,
+              "mean_length": 25.981258802528735,
+              "mean_stretch": 1.0,
+              "recovery_ticks": 0,
+              "success_post": 1.0,
+              "success_pre": 1.0,
+              "success_rate": 1.0
+            },
+            "static": {
+              "maintenance_cost": 5487.834056472467,
+              "mean_length": 25.569833417479643,
+              "mean_stretch": 1.0,
+              "recovery_ticks": 0,
+              "success_post": 0.955,
+              "success_pre": 1.0,
+              "success_rate": 0.9775
+            }
+          },
+          "scenario": "failures",
+          "seed": 45,
+          "ticks": 200
+        },
+        {
+          "event_tick": 100,
+          "routers": {
+            "mycelium": {
+              "maintenance_cost": 564.3396295322386,
+              "mean_length": 37.891090147417536,
+              "mean_stretch": 1.255595536317181,
+              "recovery_ticks": 0,
+              "success_post": 0.9975,
+              "success_pre": 1.0,
+              "success_rate": 0.99875
+            },
+            "oracle": {
+              "maintenance_cost": 4820.207277973214,
+              "mean_length": 29.687981092982184,
+              "mean_stretch": 1.0,
+              "recovery_ticks": 0,
+              "success_post": 1.0,
+              "success_pre": 1.0,
+              "success_rate": 1.0
+            },
+            "static": {
+              "maintenance_cost": 4820.207277973214,
+              "mean_length": 27.338987018614894,
+              "mean_stretch": 1.0,
+              "recovery_ticks": 0,
+              "success_post": 0.86,
+              "success_pre": 1.0,
+              "success_rate": 0.93
+            }
+          },
+          "scenario": "failures",
+          "seed": 46,
+          "ticks": 200
+        }
+      ],
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ]
+    },
+    "shifting": {
+      "averaged": {
+        "mycelium": {
+          "maintenance_cost": 601.2305101202465,
+          "mean_length": 37.70904196795569,
+          "mean_stretch": 1.3168963876932769,
+          "recovery_ticks": 0.0,
+          "success_post": 1.0,
+          "success_pre": 1.0,
+          "success_rate": 1.0
+        },
+        "oracle": {
+          "maintenance_cost": 5814.262190920938,
+          "mean_length": 28.093948709914713,
+          "mean_stretch": 1.0,
+          "recovery_ticks": 0.0,
+          "success_post": 1.0,
+          "success_pre": 1.0,
+          "success_rate": 1.0
+        },
+        "static": {
+          "maintenance_cost": 5814.262190920938,
+          "mean_length": 27.89570523667546,
+          "mean_stretch": 1.0,
+          "recovery_ticks": null,
+          "success_post": 0.0,
+          "success_pre": 1.0,
+          "success_rate": 0.5
+        }
+      },
+      "runs": [
+        {
+          "event_tick": 100,
+          "routers": {
+            "mycelium": {
+              "maintenance_cost": 592.8999779501818,
+              "mean_length": 33.66319686070039,
+              "mean_stretch": 1.2510400779803832,
+              "recovery_ticks": 0,
+              "success_post": 1.0,
+              "success_pre": 1.0,
+              "success_rate": 1.0
+            },
+            "oracle": {
+              "maintenance_cost": 5994.796912766061,
+              "mean_length": 26.20968597281728,
+              "mean_stretch": 1.0,
+              "recovery_ticks": 0,
+              "success_post": 1.0,
+              "success_pre": 1.0,
+              "success_rate": 1.0
+            },
+            "static": {
+              "maintenance_cost": 5994.796912766061,
+              "mean_length": 26.776783826331364,
+              "mean_stretch": 1.0,
+              "recovery_ticks": null,
+              "success_post": 0.0,
+              "success_pre": 1.0,
+              "success_rate": 0.5
+            }
+          },
+          "scenario": "shifting",
+          "seed": 42,
+          "ticks": 200
+        },
+        {
+          "event_tick": 100,
+          "routers": {
+            "mycelium": {
+              "maintenance_cost": 607.4889474361372,
+              "mean_length": 38.638944128194126,
+              "mean_stretch": 1.3105741211172766,
+              "recovery_ticks": 0,
+              "success_post": 1.0,
+              "success_pre": 1.0,
+              "success_rate": 1.0
+            },
+            "oracle": {
+              "maintenance_cost": 5192.039586748163,
+              "mean_length": 28.7583033809249,
+              "mean_stretch": 1.0,
+              "recovery_ticks": 0,
+              "success_post": 1.0,
+              "success_pre": 1.0,
+              "success_rate": 1.0
+            },
+            "static": {
+              "maintenance_cost": 5192.039586748163,
+              "mean_length": 30.35841288969071,
+              "mean_stretch": 1.0,
+              "recovery_ticks": null,
+              "success_post": 0.0,
+              "success_pre": 1.0,
+              "success_rate": 0.5
+            }
+          },
+          "scenario": "shifting",
+          "seed": 43,
+          "ticks": 200
+        },
+        {
+          "event_tick": 100,
+          "routers": {
+            "mycelium": {
+              "maintenance_cost": 609.4612923696077,
+              "mean_length": 36.251844198426234,
+              "mean_stretch": 1.3121169627155664,
+              "recovery_ticks": 0,
+              "success_post": 1.0,
+              "success_pre": 1.0,
+              "success_rate": 1.0
+            },
+            "oracle": {
+              "maintenance_cost": 5703.753726316843,
+              "mean_length": 26.85645817049262,
+              "mean_stretch": 1.0,
+              "recovery_ticks": 0,
+              "success_post": 1.0,
+              "success_pre": 1.0,
+              "success_rate": 1.0
+            },
+            "static": {
+              "maintenance_cost": 5703.753726316843,
+              "mean_length": 28.014275521601412,
+              "mean_stretch": 1.0,
+              "recovery_ticks": null,
+              "success_post": 0.0,
+              "success_pre": 1.0,
+              "success_rate": 0.5
+            }
+          },
+          "scenario": "shifting",
+          "seed": 44,
+          "ticks": 200
+        },
+        {
+          "event_tick": 100,
+          "routers": {
+            "mycelium": {
+              "maintenance_cost": 588.973276391539,
+              "mean_length": 39.09702719230938,
+              "mean_stretch": 1.4478909454869886,
+              "recovery_ticks": 0,
+              "success_post": 1.0,
+              "success_pre": 1.0,
+              "success_rate": 1.0
+            },
+            "oracle": {
+              "maintenance_cost": 6490.04849851327,
+              "mean_length": 26.453904924579913,
+              "mean_stretch": 1.0,
+              "recovery_ticks": 0,
+              "success_post": 1.0,
+              "success_pre": 1.0,
+              "success_rate": 1.0
+            },
+            "static": {
+              "maintenance_cost": 6490.04849851327,
+              "mean_length": 26.168842535194454,
+              "mean_stretch": 1.0,
+              "recovery_ticks": null,
+              "success_post": 0.0,
+              "success_pre": 1.0,
+              "success_rate": 0.5
+            }
+          },
+          "scenario": "shifting",
+          "seed": 45,
+          "ticks": 200
+        },
+        {
+          "event_tick": 100,
+          "routers": {
+            "mycelium": {
+              "maintenance_cost": 607.329056453767,
+              "mean_length": 40.89419746014832,
+              "mean_stretch": 1.2628598311661696,
+              "recovery_ticks": 0,
+              "success_post": 1.0,
+              "success_pre": 1.0,
+              "success_rate": 1.0
+            },
+            "oracle": {
+              "maintenance_cost": 5690.672230260354,
+              "mean_length": 32.19139110075884,
+              "mean_stretch": 1.0,
+              "recovery_ticks": 0,
+              "success_post": 1.0,
+              "success_pre": 1.0,
+              "success_rate": 1.0
+            },
+            "static": {
+              "maintenance_cost": 5690.672230260354,
+              "mean_length": 28.160211410559356,
+              "mean_stretch": 1.0,
+              "recovery_ticks": null,
+              "success_post": 0.0,
+              "success_pre": 1.0,
+              "success_rate": 0.5
+            }
+          },
+          "scenario": "shifting",
+          "seed": 46,
+          "ticks": 200
+        }
+      ],
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ]
+    },
+    "stable": {
+      "averaged": {
+        "mycelium": {
+          "maintenance_cost": 596.6704375114829,
+          "mean_length": 36.64822690553273,
+          "mean_stretch": 1.2963445724744935,
+          "recovery_ticks": 0.0,
+          "success_post": 1.0,
+          "success_pre": 1.0,
+          "success_rate": 1.0
+        },
+        "oracle": {
+          "maintenance_cost": 5814.262190920938,
+          "mean_length": 27.829776192278285,
+          "mean_stretch": 1.0,
+          "recovery_ticks": 0.0,
+          "success_post": 1.0,
+          "success_pre": 1.0,
+          "success_rate": 1.0
+        },
+        "static": {
+          "maintenance_cost": 5814.262190920938,
+          "mean_length": 27.829776192278285,
+          "mean_stretch": 1.0,
+          "recovery_ticks": 0.0,
+          "success_post": 1.0,
+          "success_pre": 1.0,
+          "success_rate": 1.0
+        }
+      },
+      "runs": [
+        {
+          "event_tick": 100,
+          "routers": {
+            "mycelium": {
+              "maintenance_cost": 585.2693808421361,
+              "mean_length": 34.94199923069169,
+              "mean_stretch": 1.2933754779484374,
+              "recovery_ticks": 0,
+              "success_post": 1.0,
+              "success_pre": 1.0,
+              "success_rate": 1.0
+            },
+            "oracle": {
+              "maintenance_cost": 5994.796912766061,
+              "mean_length": 26.414098528900286,
+              "mean_stretch": 1.0,
+              "recovery_ticks": 0,
+              "success_post": 1.0,
+              "success_pre": 1.0,
+              "success_rate": 1.0
+            },
+            "static": {
+              "maintenance_cost": 5994.796912766061,
+              "mean_length": 26.414098528900286,
+              "mean_stretch": 1.0,
+              "recovery_ticks": 0,
+              "success_post": 1.0,
+              "success_pre": 1.0,
+              "success_rate": 1.0
+            }
+          },
+          "scenario": "stable",
+          "seed": 42,
+          "ticks": 200
+        },
+        {
+          "event_tick": 100,
+          "routers": {
+            "mycelium": {
+              "maintenance_cost": 612.6615292601872,
+              "mean_length": 38.90267547172103,
+              "mean_stretch": 1.2685839439991742,
+              "recovery_ticks": 0,
+              "success_post": 1.0,
+              "success_pre": 1.0,
+              "success_rate": 1.0
+            },
+            "oracle": {
+              "maintenance_cost": 5192.039586748163,
+              "mean_length": 30.14165054025724,
+              "mean_stretch": 1.0,
+              "recovery_ticks": 0,
+              "success_post": 1.0,
+              "success_pre": 1.0,
+              "success_rate": 1.0
+            },
+            "static": {
+              "maintenance_cost": 5192.039586748163,
+              "mean_length": 30.14165054025724,
+              "mean_stretch": 1.0,
+              "recovery_ticks": 0,
+              "success_post": 1.0,
+              "success_pre": 1.0,
+              "success_rate": 1.0
+            }
+          },
+          "scenario": "stable",
+          "seed": 43,
+          "ticks": 200
+        },
+        {
+          "event_tick": 100,
+          "routers": {
+            "mycelium": {
+              "maintenance_cost": 598.1550266451374,
+              "mean_length": 39.61117614666134,
+              "mean_stretch": 1.4030897093495163,
+              "recovery_ticks": 0,
+              "success_post": 1.0,
+              "success_pre": 1.0,
+              "success_rate": 1.0
+            },
+            "oracle": {
+              "maintenance_cost": 5703.753726316843,
+              "mean_length": 27.974842426115927,
+              "mean_stretch": 1.0,
+              "recovery_ticks": 0,
+              "success_post": 1.0,
+              "success_pre": 1.0,
+              "success_rate": 1.0
+            },
+            "static": {
+              "maintenance_cost": 5703.753726316843,
+              "mean_length": 27.974842426115927,
+              "mean_stretch": 1.0,
+              "recovery_ticks": 0,
+              "success_post": 1.0,
+              "success_pre": 1.0,
+              "success_rate": 1.0
+            }
+          },
+          "scenario": "stable",
+          "seed": 44,
+          "ticks": 200
+        },
+        {
+          "event_tick": 100,
+          "routers": {
+            "mycelium": {
+              "maintenance_cost": 583.7647411190461,
+              "mean_length": 34.00214699551431,
+              "mean_stretch": 1.2675067689347341,
+              "recovery_ticks": 0,
+              "success_post": 1.0,
+              "success_pre": 1.0,
+              "success_rate": 1.0
+            },
+            "oracle": {
+              "maintenance_cost": 6490.04849851327,
+              "mean_length": 26.377502484794263,
+              "mean_stretch": 1.0,
+              "recovery_ticks": 0,
+              "success_post": 1.0,
+              "success_pre": 1.0,
+              "success_rate": 1.0
+            },
+            "static": {
+              "maintenance_cost": 6490.04849851327,
+              "mean_length": 26.377502484794263,
+              "mean_stretch": 1.0,
+              "recovery_ticks": 0,
+              "success_post": 1.0,
+              "success_pre": 1.0,
+              "success_rate": 1.0
+            }
+          },
+          "scenario": "stable",
+          "seed": 45,
+          "ticks": 200
+        },
+        {
+          "event_tick": 100,
+          "routers": {
+            "mycelium": {
+              "maintenance_cost": 603.5015096909076,
+              "mean_length": 35.78313668307528,
+              "mean_stretch": 1.249166962140605,
+              "recovery_ticks": 0,
+              "success_post": 1.0,
+              "success_pre": 1.0,
+              "success_rate": 1.0
+            },
+            "oracle": {
+              "maintenance_cost": 5690.672230260354,
+              "mean_length": 28.24078698132372,
+              "mean_stretch": 1.0,
+              "recovery_ticks": 0,
+              "success_post": 1.0,
+              "success_pre": 1.0,
+              "success_rate": 1.0
+            },
+            "static": {
+              "maintenance_cost": 5690.672230260354,
+              "mean_length": 28.24078698132372,
+              "mean_stretch": 1.0,
+              "recovery_ticks": 0,
+              "success_post": 1.0,
+              "success_pre": 1.0,
+              "success_rate": 1.0
+            }
+          },
+          "scenario": "stable",
+          "seed": 46,
+          "ticks": 200
+        }
+      ],
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ]
+    }
+  },
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "simulation": true,
+  "ticks": 200
+}
